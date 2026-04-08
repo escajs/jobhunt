@@ -1,0 +1,125 @@
+:root {
+    --bg: #FFFFFF;
+    --text-color: #F2F2F2;
+    --accent-color: #e03211;
+    --secondary-color: #d2381a;
+    --hover-color: #fc4420;
+}
+
+* {    
+    -webkit-box-sizing: border-box;    
+            box-sizing: border-box;
+}
+
+p, h1, h2, h3, h4 {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+a {    
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    font-family: "Ruda", sans-serif;
+    background-color: transparent;
+    color: var(--text-color);
+    font-size: 1rem;
+    line-height: 1.3;
+    line-height: normal;
+    font-weight: 400;
+}
+
+.quotes {
+    width: 34rem;
+    max-width: 100%;
+    position: relative;
+    padding: 2rem 1rem;
+}
+
+.quotes-item {
+    padding: 1.25rem;
+    background-color: var(--accent-color);
+    border-radius: 1rem;
+    margin: 0;
+    box-shadow: 0 10px 30px rgba(224, 50, 17, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.quotes-item:hover {
+    transform: translateY(-5px);
+}
+
+.quotes-item__text {
+    text-align: left;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+    position: relative;
+    transition: opacity 0.3s ease;
+}
+
+.quotes-item__text::before {
+    content: '❛❛';
+    position: absolute;
+    top: 0;
+    left: -0.5rem;
+    font-family: 'Ruda', sans-serif;
+    font-size: 3rem;
+    line-height: 1;
+    letter-spacing: -0.1rem;
+}
+
+.quotes-item__footer {
+    text-align: right;
+    font-style: italic;
+    font-weight: 800;
+}
+
+.quotes-item__author {
+    transition: opacity 0.3s ease;
+}
+
+.quotes__button {
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 2.5rem;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    position: absolute;
+    bottom: -1rem;
+    right: 1.5rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    font-size: 1.2rem;
+}
+
+.quotes__button:hover {
+    background-color: var(--hover-color);
+    cursor: pointer;
+}
+
+@media screen and (max-width: 34rem) {    
+    .quotes-item {
+        padding: 1rem;
+    }
+
+    .quotes-item__text {
+        font-size: 1.5rem;
+    }
+
+    .quotes-item__text::before {
+        font-size: 2.5rem;
+    }
+}
